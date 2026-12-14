@@ -1,134 +1,88 @@
-# 👋 Hey, I'm Ghanz626
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ghanz626+%F0%9F%91%8B;Also+known+as+Ghanz162;Web+Developer+%7C+Creator;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,100:0c2d48&height=140&section=header&text=GHANZ626&fontSize=48&fontColor=38bdf8&fontAlignY=52&desc=GHANZ162%20%E2%80%A2%20WEB%20DEV%20%26%20DIGITAL%20CREATOR&descAlignY=76&descSize=14" width="100%" />
 
-<br>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ghanz626-vzentra&label=Profile%20Views&color=00ffff&style=for-the-badge" alt="Profile Views"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=580&lines=console.log('Hello%2C+World!')+%E2%80%94+Ghanz626;Crafting+clean+web+experiences+%26+UI;Always+shipping%2C+always+learning." alt="Typing SVG" />
+
+<br/><br/>
+
+<a href="https://ghanz626-vzentra.github.io/Ghanz626/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-38bdf8?style=flat-square&logo=googlechrome&logoColor=090d16" /></a>
+<a href="https://www.instagram.com/ghanz626"><img src="https://img.shields.io/badge/INSTAGRAM-@GHANZ626-1e293b?style=flat-square&logo=instagram&logoColor=38bdf8" /></a>
+<a href="https://www.tiktok.com/@ghanz626"><img src="https://img.shields.io/badge/TIKTOK-@GHANZ626-1e293b?style=flat-square&logo=tiktok&logoColor=38bdf8" /></a>
+<a href="https://github.com/Ghanz626-vzentra"><img src="https://img.shields.io/badge/GITHUB-GHANZ626--VZENTRA-1e293b?style=flat-square&logo=github&logoColor=38bdf8" /></a>
 
 </div>
 
----
-
-## 🚀 About Me
-
-> **Ghanz626** — also known as **Ghanz162**.
-
-I'm a developer and digital creator who enjoys building websites, experimenting with technology, and creating interesting digital projects.
-
-```text
-╭──────────────────────────────────────╮
-│              GHANZ626                │
-├──────────────────────────────────────┤
-│ 🧑 Name       : Ghanz626/ghanz162    │
-│ ⚡ Friend      : iqz & zakki store   │
-│ 💻 Focus      : Web Development      │
-│ 🎨 Interest   : UI / UX & Design     │
-│ 🔥 Currently  : Building & Learning  │
-╰──────────────────────────────────────╯
-```
+<br/>
 
 ---
 
-## 💻 Tech Stack
+<br/>
+
+<table>
+  <tr>
+    <td width="64%" valign="middle">
+      <h3>// ABOUT</h3>
+      <p>
+        Hi, I'm <strong>Ghanz626</strong> (also known as <strong>Ghanz162</strong>). I build web interfaces, experiment with modern tools, and turn raw ideas into working digital products.
+      </p>
+      <ul>
+        <li><strong>Focus:</strong> Frontend, Web Apps &amp; UI/UX</li>
+        <li><strong>Stack:</strong> JavaScript, Node.js, Python, Flutter</li>
+        <li><strong>Circle:</strong> Collaborating &amp; building alongside <code>iqz</code> and <code>zakki store</code></li>
+        <li><strong>Vibe:</strong> Clean code, dark mode, sharp visuals</li>
+      </ul>
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <img src="https://media.tenor.com/2roX3uxz_68AAAAC/anime-girl-coding.gif" width="220" style="border-radius: 10px;" alt="Anime Girl Coding" />
+      <br/>
+      <sub><i>Late night build session</i></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### // TECH STACK
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,git,github,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=js,nodejs,python,flutter,html,css,mongodb,git,github,vscode,linux&theme=dark&perline=6" />
 </div>
 
----
+<br/>
 
-## 🌐 Find Me
+### // FEATURED
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Ghanz626 Personal Site</h4>
+      <p>My personal hub, digital identity, and web experiments showcase.</p>
+      <a href="https://ghanz626-vzentra.github.io/Ghanz626/"><code>ghanz626-vzentra.github.io/Ghanz626</code></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚡ Zakki Store</h4>
+      <p>Digital storefront project connected with my friend &amp; collaborator.</p>
+      <a href="https://zakki.store"><code>zakki.store</code></a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### // STATS
 
 <div align="center">
-
-<a href="https://www.tiktok.com/@ghanz626">
-<img src="https://img.shields.io/badge/TikTok-Ghanz626-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
-</a>
-
-<a href="https://www.instagram.com/ghanz626">
-<img src="https://img.shields.io/badge/Instagram-Ghanz626-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="https://github.com/Ghanz626-vzentra">
-<img src="https://img.shields.io/badge/GitHub-Ghanz626--vzentra-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Ghanz626-vzentra&show_icons=true&hide_border=true&bg_color=090d16&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" />
+  <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=Ghanz626-vzentra&hide_border=true&background=090d16&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideNums=e2e8f0&sideLabels=94a3b8&dates=64748b" />
 </div>
 
----
-
-
-## 🔥 Contribution
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ghanz626-vzentra&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🛠️ Featured Project
-
-### 🌐 Ghanz626 Website
-
-My personal website and digital profile.
-
-**website my Friend:**
-https://zakki.store
-
-**Website:**
-https://ghanz626-vzentra.github.io/Ghanz626/
-
----
-
-## 🎯 My Goals
-
-```text
-[✓] Learn Web Development
-[✓] Build Creative Websites
-[✓] Learn JavaScript
-[→] Improve UI/UX Design
-[→] Build Bigger Projects
-[→] Create Something Amazing
-```
-
----
-
-## 💡 Currently Learning
-
-```javascript
-const ghanz = {
-    name: "Ghanz626",
-    alias: "Ghanz162",
-
-    learning: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "Node.js",
-        "UI/UX"
-    ],
-
-    goal: "Build something people remember 🚀"
-};
-```
+<br/>
 
 ---
 
 <div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-**If you like my projects, consider giving them a ⭐**
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-
+  <sub>Built by <strong>Ghanz626</strong> • Keep shipping.</sub>
 </div>
